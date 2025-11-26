@@ -4,24 +4,15 @@
     "type": "split",
     "children": [
       {
-        "id": "d993f47db9b707b6",
+        "id": "ab6f00874eab8d75",
         "type": "tabs",
         "children": [
           {
-            "id": "2eff7ee7cc95f6b2",
+            "id": "f87f45437b18abc8",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Obligatory Folder/Workspace.canvas",
-                "viewState": {
-                  "x": 1418.646974090158,
-                  "y": -226.20926494448693,
-                  "zoom": -0.14601329360478088
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Workspace"
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -44,9 +35,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical"
-              },
-              "icon": "lucide-folder-closed",
-              "title": "Files"
+              }
             }
           },
           {
@@ -61,9 +50,7 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              },
-              "icon": "lucide-search",
-              "title": "Search"
+              }
             }
           },
           {
@@ -71,9 +58,7 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
-              "icon": "lucide-bookmark",
-              "title": "Bookmarks"
+              "state": {}
             }
           }
         ]
@@ -96,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Obligatory Folder/Workspace.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,9 +88,7 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks for Workspace"
+              }
             }
           },
           {
@@ -115,12 +97,9 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Obligatory Folder/Workspace.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Outgoing links from Workspace"
+              }
             }
           },
           {
@@ -131,9 +110,7 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
+              }
             }
           },
           {
@@ -141,11 +118,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Obligatory Folder/Workspace.canvas"
-              },
-              "icon": "lucide-list",
-              "title": "Outline of Workspace"
+              "state": {}
             }
           }
         ]
@@ -165,10 +138,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "2eff7ee7cc95f6b2",
+  "active": "f87f45437b18abc8",
   "lastOpenFiles": [
-    "Obligatory Folder/Enemy Ai animator.md",
     "Obligatory Folder/Workspace.canvas",
+    "Obligatory Folder/Enemy Ai animator.md",
     "Obligatory Folder/Enemy Ai controller.md",
     "Obligatory Folder/Camera controller script.md",
     "Obligatory Folder/Drone control script.md",
